@@ -31,7 +31,7 @@ takes no responsibility for misuse.
 ## Installation
 
 ```bash
-git clone <your-repo-url>
+git clone http://github.com/ezozbekkhd/recon-toolkit
 cd recon-toolkit
 pip install -r requirements.txt
 ```
